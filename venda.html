@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>afiliado kiwify</title>
+  <meta name="description" content="Descubra como [benefício principal] com o método [nome do produto]." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d12;--card:#121622;--muted:#8b90a1;--text:#e8ebf3;--primary:#5eead4;--primary-dark:#32d3bd;--accent:#a78bfa;--ring:rgba(94,234,212,.3)
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;background:radial-gradient(1200px 800px at 80% -10%,#1a2033 0%,#0b0d12 60%);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid #2a3146;border-radius:999px;background:rgba(18,22,34,.6);color:var(--muted);font-size:12px}
+    .grid{display:grid;gap:24px}
+    .hero{padding:56px 0}
+    .hero h1{font-size: clamp(28px, 6vw, 48px);line-height:1.1;margin:10px 0 16px}
+    .hero p.lead{font-size: clamp(16px,2.8vw,20px);color:#b6bbcb;max-width:720px;margin:0}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0));border:1px solid #1e2436;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35);backdrop-filter: blur(6px)}
+    .card.pad{padding:24px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;border-radius:14px;background:linear-gradient(135deg,var(--primary),var(--accent));color:#081016;font-weight:700;border:none;cursor:pointer;box-shadow:0 10px 24px var(--ring);transition:transform .08s ease, box-shadow .2s}
+    .cta:hover{transform:translateY(-1px);box-shadow:0 14px 28px var(--ring)}
+    .cta.secondary{background:transparent;color:var(--text);border:1px solid #2a3146;box-shadow:none}
+    .media{aspect-ratio:16/9;border-radius:16px;background:#0f1320;border:1px solid #1e2436;display:flex;align-items:center;justify-content:center;color:#6b7280}
+    .list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+    .list li{display:flex;gap:12px;align-items:flex-start}
+    .check{width:22px;height:22px;border-radius:6px;background:rgba(94,234,212,.12);border:1px solid #2b3a38;display:grid;place-items:center;flex:0 0 22px}
+    .muted{color:#a3a8b8}
+    .section{padding:36px 0}
+    .section h2{font-size: clamp(22px,4vw,32px);margin:0 0 8px}
+    .section p{margin:0 0 12px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#1a1f30;border:1px solid #2a3146;color:#b6bbcb;font-size:12px}
+    .cols-2{display:grid;grid-template-columns:1fr;gap:24px}
+    @media(min-width:900px){.cols-2{grid-template-columns:1.15fr .85fr}}
+    .benefits{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:700px){.benefits{grid-template-columns:repeat(3,1fr)}}
+    .benefit{padding:18px;border-radius:16px;border:1px solid #1e2436;background:#0e1322}
+    .benefit h3{margin:6px 0 6px;font-size:18px}
+    .benefit p{margin:0;color:#b6bbcb;font-size:14px}
+    .testimonials{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:800px){.testimonials{grid-template-columns:repeat(3,1fr)}}
+    blockquote{margin:0;padding:16px;border-radius:16px;border:1px solid #20304a;background:#0f1526;font-size:14px}
+    blockquote footer{margin-top:10px;color:#9aa1b6;font-size:12px}
+    .faq details{border:1px solid #20304a;border-radius:14px;padding:14px;background:#0f1526}
+    .faq summary{cursor:pointer;font-weight:600}
+    .footer{padding:28px 0;color:#8b90a1;border-top:1px solid #1e2436;font-size:12px}
+    .notice{font-size:12px;color:#98a0b3}
+    .header{position:sticky;top:0;backdrop-filter: blur(8px);background:rgba(11,13,18,.6);border-bottom:1px solid #181e2d;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+    .nav a.btn{font-size:14px}
+  </style>
+  <!-- META PIXEL: substitua pelo seu pixel (opcional) -->
+  <!--
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'COLOQUE_SEU_PIXEL_AQUI');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=COLOQUE_SEU_PIXEL_AQUI&ev=PageView&noscript=1"/></noscript>
+  -->
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="badge">🌱 Pré‑venda • Afiliado</div>
+      <a class="cta secondary btn" href="#cta">Quero acessar</a>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <div class="grid cols-2">
+      <section>
+        <span class="pill">Saúde e alimentação</span>
+        <h1>Descubra como <span style="background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent">[benefício principal]</span> com o método <strong>[Nome do Produto]</strong></h1>
+        <p class="lead">Se você já tentou <em></em> e não viu resultados, este passo a passo foi criado para quem quer <strong></strong> de forma simples e comprovada.</p>
+        <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+          <a id="cta" class="cta" href="https://pay.kiwify.com.br/SEU_LINK_DE_AFILIADO" target="_blank" rel="nofollow noopener">Começar agora</a>
+          <a class="cta secondary" href="">Ver como funciona</a>
+        </div>
+        <p class="notice" style="margin-top:10px">Acesso imediato • Garantia de 7 dias* • Pagamento seguro pela Kiwify</p>
+      </section>
+      <aside class="card pad">
+        <div class="media"></div>
+        <ul class="list" style="margin-top:16px">
+          <li>
+            <div class="check">✔</div>
+            <div>
+              <strong>Para iniciantes</strong><br><span class="muted">Metodologia clara, sem termos complicados.</span>
+            </div>
+          </li>
+          <li>
+            <div class="check">✔</div>
+            <div>
+              <strong>Passo a passo aplicável</strong><br><span class="muted">Você implementa enquanto aprende.</span>
+            </div>
+          </li>
+          <li>
+            <div class="check">✔</div>
+            <div>
+              <strong>Bônus exclusivos</strong><br><span class="muted">Planilhas, templates e comunidade.</span>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <section id="como-funciona" class="container section">
+    <h2>Como funciona</h2>
+    <p class="muted">Em poucas etapas você sai do zero até <strong>[resultado]</strong>:</p>
+    <div class="benefits" style="margin-top:12px">
+      <div class="benefit">
+        <h3>1) Fundamentos</h3>
+        <p>Aprenda o essencial para evitar erros comuns e acelerar seus resultados.</p>
+      </div>
+      <div class="benefit">
+        <h3>2) Mão na massa</h3>
+        <p>Aplicação guiada com exercícios e exemplos práticos.</p>
+      </div>
+      <div class="benefit">
+        <h3>3) Escala</h3>
+        <p>Otimize, acompanhe métricas e multiplique o que funciona.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>O que você vai receber</h2>
+    <div class="grid benefits" style="margin-top:12px">
+      <div class="benefit"><h3>📘 Aulas em vídeo</h3><p>Acesso imediato e vitalício ao conteúdo.</p></div>
+      <div class="benefit"><h3>🧩 Materiais</h3><p>Templates, checklists e planilhas.</p></div>
+      <div class="benefit"><h3>💬 Suporte</h3><p>Canal direto para tirar dúvidas.</p></div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Depoimentos</h2>
+    <div class="testimonials" style="margin-top:12px">
+      <blockquote>
+        “Consegui <strong>[resultado]</strong> na primeira semana. Didática simples e direta.”
+        <footer>— [Nome da pessoa]</footer>
+      </blockquote>
+      <blockquote>
+        “Economizei meses de tentativa e erro. Vale cada centavo.”
+        <footer>— [Nome da pessoa]</footer>
+      </blockquote>
+      <blockquote>
+        “Finalmente um método que funciona para quem tem pouco tempo.”
+        <footer>— [Nome da pessoa]</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="container section faq">
+    <h2>Perguntas frequentes</h2>
+    <div class="grid" style="margin-top:12px">
+      <details>
+        <summary>Quanto tempo terei acesso?</summary>
+        <div class="muted">Acesso vitalício às aulas e materiais (salvo indicação diferente do produtor).</div>
+      </details>
+      <details>
+        <summary>Existe garantia?</summary>
+        <div class="muted">Sim, garantia de 7 dias pela Kiwify conforme código de defesa do consumidor.</div>
+      </details>
+      <details>
+        <summary>Como recebo o acesso?</summary>
+        <div class="muted">Após a compra, você recebe automaticamente no e‑mail cadastrado.</div>
+      </details>
+    </div>
+  </section>
+
+  <section class="container section" style="text-align:center">
+    <a class="cta" href="https://pay.kiwify.com.br/SEU_LINK_DE_AFILIADO" target="_blank" rel="nofollow noopener">Quero começar agora</a>
+    <p class="notice" style="margin-top:10px">Pagamento processado pela Kiwify • Pix, Cartão e Boleto</p>
+  </section>
+
+  <footer class="container footer">
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+      <span>© <span id="year"></span> [Seu Nome/Marca]. Todos os direitos reservados.</span>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="#" class="muted">Termos</a>
+        <a href="#" class="muted">Privacidade</a>
+        <a href="#" class="muted">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Atualiza o ano automaticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Rastreie cliques no CTA (exemplo sem Pixel)
+    document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(el){
+      el.addEventListener('click', function(){
+        try{window.localStorage.setItem('lastCtaClick', Date.now().toString())}catch(e){}
+      })
+    })
+  </script>
+</body>
+</html>
